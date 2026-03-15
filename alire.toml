@@ -1,0 +1,11 @@
+name = "dungon_crawler"
+description = "A dungon crawler in ada"
+version = "0.1.0-dev"
+
+authors = ["Riley Watson"]
+maintainers = ["Riley Watson <ryewatson09@disroot.org>"]
+licenses = "MIT OR Apache-2.0 WITH LLVM-exception"
+website = ""
+tags = []
+
+executables = ["dungon_crawler"]
